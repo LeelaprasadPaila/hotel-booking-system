@@ -6,3 +6,7 @@ __pycache__/
 .pytest_cache/
 .vscode/
 .env
+/data/
+*.db
+*.db-shm
+*.db-wal
